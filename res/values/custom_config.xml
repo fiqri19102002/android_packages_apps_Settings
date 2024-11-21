@@ -32,4 +32,7 @@
     <!-- HAL-owned face preview size, must match a supported camera size -->
     <integer name="face_preview_width">1080</integer>
     <integer name="face_preview_height">1080</integer>
+
+    <!-- Show Now Playing -->
+    <bool name="config_show_now_playing">false</bool>
 </resources>
